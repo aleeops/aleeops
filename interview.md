@@ -5,6 +5,7 @@
     1. What do you enjoy about your current role, what do you dislike about it
 1. What work achievement are you most proud of?
 1. What are your strengths and weaknesses?
+1. Description of position / company, program spiel
 1. Salary expectations?
 1. Where are you located? Willing to relocate?
 1. What is your timeline?
@@ -13,8 +14,8 @@
 # Interview
 
 ## Intro
-1. Intro
-1. Program spiel
+1. Introduce team
+1. Company, program spiel
 1. Tell us about yourself
 1. Which side of DevOps are you on: Infra vs. App-level
 1. What do you enjoy about your current role, what do you dislike about it
