@@ -1,3 +1,13 @@
+# Phone screen
+1. Tell me about yourself
+1. Why do you want to work here? / Why are you leaving your current position?
+1. What are your strengths and weaknesses?
+1. What do you enjoy about your current role, what do you dislike about it
+1. What is your greatest achievement?
+1. Salary expectations?
+1. Where are you located? Willing to relocate?
+1. What is your timeline?
+
 # Interview
 
 ## Intro
